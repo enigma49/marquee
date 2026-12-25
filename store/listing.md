@@ -121,11 +121,13 @@ lending.
 
 ## Before submitting
 
-- [ ] Deploy the guest backend and build the extension with `WXT_GUEST_API_URL` set to it.
+- [x] Guest backend live at https://marquee-guest.marquee-guest.workers.dev; the zip is built
+      with `WXT_GUEST_API_URL=https://marquee-guest.marquee-guest.workers.dev npm run zip`.
 - [x] Website live at https://marquee-wine-psi.vercel.app (personal Vercel). When a domain is
       mapped, swap it in for that address everywhere above.
-- [ ] Create a Marquee-only email address and put it in the one remaining blank in
-      `site/privacy.html` (the operator name, Hamza Shaikh, is filled in).
+- [x] Privacy policy names Hamza Shaikh, contact shaikhhamza157@gmail.com.
+- [ ] Rotate the Turnstile secret and the Gemini key (both were pasted in chat), then set the
+      new values with `worker/set-secret.sh <NAME>`.
 - [ ] Upload a draft to get the extension's store ID, then set the worker's
       `ALLOWED_ORIGINS` to `chrome-extension://<that id>` and redeploy.
 - [ ] Bump the version in `package.json` if the draft package was already uploaded.
