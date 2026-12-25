@@ -29,7 +29,8 @@ export const MODES: AnswerMode[] = [
   {
     id: 'code',
     label: 'Code',
-    prompt: `${BASE} Treat it as code, a stack trace or a technical error. Say what is wrong, then give one corrected code block and a one-line reason.`,
+    // The style stays selected between snips, so it must still help when the snip has no code.
+    prompt: `${BASE} If it contains code, a stack trace or a technical error: say what is wrong, then give one corrected code block and a one-line reason. If it contains none, don't say so; answer the question about it plainly, as a technical reader would want.`,
   },
 ];
 
