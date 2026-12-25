@@ -1,0 +1,26 @@
+{
+  "name": "marquee",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Snip anything on a page and ask AI about it, on your device first.",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.2",
+    "katex": "~0.16.22",
+    "marked": "^18.4.4",
+    "marked-katex-extension": "^5.1.13"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  }
+}

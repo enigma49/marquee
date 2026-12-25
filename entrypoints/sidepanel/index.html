@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marquee</title>
+</head>
+<body>
+  <header class="bar">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+        <rect x="6.5" y="6.5" width="15" height="15" rx="2" fill="none" stroke="#fff" stroke-width="2.2" stroke-dasharray="3.4 2.6"/>
+        <path d="M23 15.5c.5 2.9 2 4.4 4.9 4.9-2.9.5-4.4 2-4.9 4.9-.5-2.9-2-4.4-4.9-4.9 2.9-.5 4.4-2 4.9-4.9z" fill="#fff"/>
+      </svg>
+      <span>Marquee</span>
+    </div>
+    <button id="new" class="icon" type="button" aria-label="New chat" title="New chat">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    </button>
+    <button id="toggle-settings" class="icon" type="button" aria-label="Settings" title="Settings" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+    </button>
+  </header>
+
+  <main id="chat-view">
+    <section id="home" class="home">
+      <svg class="hero" viewBox="0 0 300 150" role="img" aria-label="A web page with a dashed box drawn around a chart, and an answer bubble beside it">
+        <rect x="8" y="8" width="196" height="134" rx="10" class="page"/>
+        <rect x="8" y="8" width="196" height="20" rx="10" class="chrome"/>
+        <circle cx="22" cy="18" r="3" class="dot"/><circle cx="32" cy="18" r="3" class="dot"/><circle cx="42" cy="18" r="3" class="dot"/>
+        <rect x="22" y="40" width="110" height="7" rx="3.5" class="line"/>
+        <rect x="22" y="53" width="150" height="5" rx="2.5" class="line soft"/>
+        <rect x="22" y="63" width="135" height="5" rx="2.5" class="line soft"/>
+        <rect x="30" y="104" width="14" height="22" rx="2" class="bar1"/>
+        <rect x="50" y="92" width="14" height="34" rx="2" class="bar1"/>
+        <rect x="70" y="98" width="14" height="28" rx="2" class="bar1"/>
+        <rect x="90" y="84" width="14" height="42" rx="2" class="bar2"/>
+        <rect x="22" y="78" width="92" height="56" rx="3" class="ants"/>
+        <path d="M114 134l10 6-3 1 3 6-2 1-3-6-3 2z" class="cursor"/>
+        <rect x="186" y="62" width="106" height="62" rx="12" class="bubble"/>
+        <path d="M196 124l-6 10 16-10z" class="bubble"/>
+        <rect x="198" y="75" width="70" height="6" rx="3" class="bline"/>
+        <rect x="198" y="88" width="82" height="5" rx="2.5" class="bline soft"/>
+        <rect x="198" y="99" width="60" height="5" rx="2.5" class="bline soft"/>
+      </svg>
+      <h2>Snip anything. Ask anything.</h2>
+      <p class="lede">Drag a box around a question, chart, error or paragraph and get the answer right here, without leaving the page.</p>
+
+      <button id="snip" class="cta" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" stroke-dasharray="3 3"/></svg>
+        Snip an area
+        <kbd id="shortcut"></kbd>
+      </button>
+      <div class="quick">
+        <button id="ask-page" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>
+          Summarize this page
+        </button>
+        <p class="tip">Tip: highlight text on any page, then click <b>Ask Marquee</b>.</p>
+      </div>
+
+      <section id="setup" class="setup" hidden aria-labelledby="setup-title">
+        <h3 id="setup-title">One step before your first answer</h3>
+        <div class="option" id="setup-device">
+          <div class="opt-text">
+            <b>Answer on this device</b> <span class="badge">Free · private</span>
+            <p id="setup-device-note" class="muted"></p>
+          </div>
+          <button id="setup-download" type="button">Download</button>
+        </div>
+        <div class="option">
+          <div class="opt-text">
+            <b>Use a free Gemini key</b>
+            <p class="muted">About a minute at Google AI Studio. The key stays in this browser.</p>
+          </div>
+          <a id="get-gemini-key" class="link-btn" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Get a key</a>
+          <form id="quick-key" class="quick-key">
+            <input id="quick-key-input" type="password" autocomplete="off" spellcheck="false" placeholder="Paste your Gemini key" aria-label="Gemini API key">
+            <button type="submit">Save</button>
+          </form>
+        </div>
+      </section>
+
+      <p id="engine-note" class="engine"></p>
+    </section>
+    <ol id="log" class="log" aria-live="polite"></ol>
+    <!-- Turnstile frame for Marquee Free. Collapsed unless Turnstile needs a click. -->
+    <section id="challenge" class="challenge" aria-label="Security check">
+      <p>Quick check before your first free answer</p>
+    </section>
+  </main>
+
+  <main id="settings-view" hidden>
+    <div class="settings-head">
+      <h2>Settings</h2>
+      <button id="close-settings" type="button">Done</button>
+    </div>
+
+    <section class="card">
+      <h3>On this device</h3>
+      <p class="muted">Chrome’s built-in AI answers privately and for free. Your snip never leaves your computer. It needs a supported computer and a one-time download.</p>
+      <label class="switch"><input id="on-device-enabled" type="checkbox"> <span>Use on-device AI first</span></label>
+      <p id="on-device-status" class="status"></p>
+      <button id="download-model" type="button" hidden>Download the on-device model</button>
+    </section>
+
+    <section class="card">
+      <h3>Highlighting text</h3>
+      <p class="muted">When this panel is open, text you highlight shows up above the question box. When it’s closed, a small button appears beside the highlight.</p>
+      <label class="switch"><input id="selection-button" type="checkbox"> <span>Show the “Ask Marquee” button</span></label>
+    </section>
+
+    <section class="card">
+      <h3>Marquee Free</h3>
+      <p class="muted">Free answers with no key and no sign-up, up to a daily limit. Used when on-device AI and your own keys can’t answer.</p>
+      <label class="switch"><input id="guest-enabled" type="checkbox"> <span>Use Marquee Free</span></label>
+      <p class="muted privacy">Marquee Free sends your question, and your snip or text, through our server to a free AI provider such as Google Gemini or Groq. Our server keeps none of your questions, snips or answers; the provider’s own terms apply.</p>
+    </section>
+
+    <section class="card">
+      <h3>Your API keys</h3>
+      <p class="muted">Used when on-device AI is off or can’t answer. Keys stay in this browser and go only to that provider. Gemini and Groq both have free tiers.</p>
+      <div id="providers"></div>
+    </section>
+
+    <section class="card">
+      <h3>Order</h3>
+      <p class="muted">Marquee tries these top to bottom and moves on if one is rate-limited or down.</p>
+      <ol id="order" class="order"></ol>
+    </section>
+
+    <p id="saved" class="status" role="status"></p>
+  </main>
+
+  <footer id="composer" class="composer">
+    <!-- Text highlighted on the page while the panel is open. -->
+    <div id="picked" class="picked" hidden>
+      <div class="picked-text"><b>Highlighted</b> <span id="picked-preview"></span></div>
+      <button id="picked-ask" type="button" class="picked-ask">Ask</button>
+      <button id="picked-clear" type="button" class="icon" aria-label="Ignore the highlight" title="Ignore">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div id="modes" class="modes" role="radiogroup" aria-label="Answer style"></div>
+    <form id="ask-form" class="ask">
+      <button id="snip-inline" class="icon" type="button" aria-label="Snip an area" title="Snip an area">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" stroke-dasharray="3 3"/></svg>
+      </button>
+      <textarea id="question" rows="1" placeholder="Ask anything, or snip first"></textarea>
+      <button id="send" class="send" type="submit" aria-label="Ask">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </button>
+      <button id="stop" class="send" type="button" aria-label="Stop" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5" class="fill"/></svg>
+      </button>
+    </form>
+  </footer>
+
+  <script type="module" src="./main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "extends": "./.wxt/tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "noUncheckedIndexedAccess": true
+  },
+  // worker/ is checked by its own tsconfig (Cloudflare types, no DOM). This list replaces the
+  // generated one rather than adding to it, so it repeats node_modules and .output.
+  "exclude": ["node_modules", "**/node_modules", ".output", "worker"]
+}

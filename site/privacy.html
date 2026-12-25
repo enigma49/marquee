@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marquee privacy policy</title>
+<meta name="claude:search" content="The privacy policy for Marquee, a Chrome extension for asking AI about snips, highlighted text and web pages. A plain, readable document with a short summary at the top, then what stays on your computer, what the free service receives and keeps, which AI providers are used, and your choices. A privacy notice.">
+<meta name="description" content="What Marquee does with your snips, highlights and questions: what stays on your computer, what the free service receives and keeps, and your choices.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="index.html"><img src="icon.png" alt="">Marquee</a>
+  <nav aria-label="Main">
+    <a href="index.html#how">How it works</a>
+    <a href="index.html#free">Free answers</a>
+    <a href="privacy.html" aria-current="page">Privacy</a>
+    <a href="index.html#faq">Questions</a>
+  </nav>
+</header>
+
+<main class="band">
+  <article class="doc">
+    <h1>Privacy policy</h1>
+    <p class="muted">Effective 25 December 2026. This covers the Marquee browser extension and the Marquee Free service it uses.</p>
+
+    <section class="summary" aria-label="Summary">
+      <h2 style="margin-top:0">In short</h2>
+      <ul>
+        <li>Marquee looks at a page only when you snip it, highlight text on it, or ask for a summary.</li>
+        <li>Your settings, any API keys you add, and your chats stay in your browser. Chats aren’t saved at all.</li>
+        <li>When Marquee Free answers, your question passes through our server to an AI provider. Our server keeps none of your questions, snips or answers: only daily counts of how many answers were given.</li>
+        <li>No accounts, ads, analytics or tracking. We never sell or share your data for anyone’s marketing.</li>
+      </ul>
+    </section>
+
+    <ul class="toc" aria-label="Sections">
+      <li><a href="#who">Who we are</a></li>
+      <li><a href="#browser">In your browser</a></li>
+      <li><a href="#routes">Where questions go</a></li>
+      <li><a href="#free">Marquee Free</a></li>
+      <li><a href="#providers">AI providers</a></li>
+      <li><a href="#never">What we never do</a></li>
+      <li><a href="#choices">Your choices</a></li>
+      <li><a href="#changes">Changes</a></li>
+    </ul>
+
+    <h2 id="who">Who we are</h2>
+    <p>Marquee is made by Hamza Shaikh (“we”). For any question about this policy or your data, write to <span class="blank">Marquee contact email to be added</span>.</p>
+
+    <h2 id="browser">What stays in your browser</h2>
+    <p>Marquee keeps these in your browser’s own extension storage, on your computer. We can’t see them.</p>
+    <ul>
+      <li><b>Your settings</b>: answer style, the order of answer sources, and which features are on.</li>
+      <li><b>API keys you add</b>. Each key is sent only to the company it belongs to, with your requests to that company.</li>
+      <li><b>A random install ID</b>, made by Marquee when it first needs Marquee Free. It isn’t linked to your name, email or Google account. It lets the free service count your daily answers.</li>
+      <li><b>A Marquee Free session pass</b>, valid for 24 hours, so the security check doesn’t run on every question.</li>
+    </ul>
+    <p><b>Chats are not saved.</b> A conversation exists only while the panel is open. Starting a new chat or closing the panel clears it.</p>
+
+    <h3>When Marquee looks at a page</h3>
+    <ul>
+      <li><b>Snip</b>: when you drag a box, Marquee takes a screenshot of the visible page and keeps only the area you chose.</li>
+      <li><b>Summarize this page</b>: when you ask for it, Marquee reads the page’s visible text (up to 24,000 characters).</li>
+      <li><b>Highlighting</b>: Marquee runs a small script on the pages you visit so it can offer the Ask Marquee button. When you finish highlighting text, the script passes that text to the Marquee panel, inside your browser. It leaves your browser only if you ask about it.</li>
+    </ul>
+    <p>Marquee doesn’t read your browsing history, and it doesn’t look at pages you haven’t snipped, highlighted on or asked it to summarize.</p>
+
+    <h2 id="routes">Where your question goes</h2>
+    <p>When you ask, Marquee sends your question, with the snip or text it’s about and the conversation so far, to the first source that can answer. Each answer is labelled with where it came from.</p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Answer source</th><th>Where your question goes</th><th>Whose terms apply</th></tr></thead>
+        <tbody>
+          <tr><td>On this device</td><td>Nowhere. Chrome’s built-in AI answers on your computer.</td><td>Google’s Chrome terms</td></tr>
+          <tr><td>Your own API key</td><td>Straight from your browser to that company (Google, Groq, OpenRouter or OpenAI). It doesn’t pass through us.</td><td>That company’s</td></tr>
+          <tr><td>Marquee Free</td><td>Through our server, which passes it to an AI provider (see below).</td><td>This policy and the provider’s</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="free">Marquee Free</h2>
+    <h3>What our server receives</h3>
+    <ul>
+      <li>Your question, the snip or text it’s about, and the conversation so far.</li>
+      <li>Your session pass, which carries your install ID.</li>
+      <li>Your IP address, as part of any internet connection.</li>
+      <li>A security check from Cloudflare Turnstile when a new session starts, which tells real browsers from automated abuse. Cloudflare may collect signals from your browser to do this, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a>.</li>
+    </ul>
+
+    <h3>What our server keeps</h3>
+    <p>Only counters, to enforce the daily free allowance:</p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Counter</th><th>Identified by</th><th>Holds</th></tr></thead>
+        <tbody>
+          <tr><td>Your daily answers</td><td>Your random install ID</td><td>Today’s date and a number</td></tr>
+          <tr><td>Your network’s daily answers and new sessions</td><td>A keyed, one-way hash of your IP address, never the address itself</td><td>Today’s date and a number</td></tr>
+          <tr><td>The whole service’s daily answers</td><td>Nothing about you</td><td>Today’s date and a number</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Each counter keeps only its latest day: the next day’s count replaces it.</p>
+    <p><b>Our server does not store your questions, snips, text or answers.</b> It passes them to the provider and back, and keeps no copy. Our own error records say only which provider failed and how (for example “provider gemini failed with 404”), never what you asked.</p>
+    <p>Our server runs on Cloudflare. Cloudflare keeps basic records of each request, such as the time, the address requested, the result, and the connection’s IP address and country, so we can find faults. These records are deleted after at most 7 days and contain none of your questions or answers.</p>
+
+    <h2 id="providers">AI providers behind Marquee Free</h2>
+    <p>Marquee Free passes your question to one of these, and the answer’s label names which one answered:</p>
+    <ul>
+      <li><b>Google Gemini</b>, on Google’s free tier. Under <a href="https://ai.google.dev/gemini-api/terms">Google’s terms for unpaid Gemini API use</a>, Google may use what is sent to improve its products, and people at Google may read it. Don’t send anything sensitive through Marquee Free; use on-device answers or your own paid key for that.</li>
+      <li><b>Cloudflare Workers AI</b>, for text questions, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a>.</li>
+    </ul>
+    <p>If we add another provider, we’ll name it here before it answers anyone’s questions.</p>
+
+    <h2 id="never">What we never do</h2>
+    <ul>
+      <li>Sell your data, or share it for advertising or anyone’s marketing.</li>
+      <li>Use analytics, ads, tracking pixels or fingerprinting, in the extension or on this website.</li>
+      <li>Build a profile of you, or link your use of Marquee to your identity.</li>
+      <li>Use your questions to train AI models of our own.</li>
+    </ul>
+    <p>Marquee’s use of information received from Google APIs adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2 id="choices">Your choices</h2>
+    <ul>
+      <li><b>Turn off Marquee Free</b> in Settings, and nothing goes through our server.</li>
+      <li><b>Turn off the Ask Marquee button</b> in Settings, under Highlighting text.</li>
+      <li><b>Remove Marquee</b> from your browser to delete everything it kept there: settings, keys and the install ID. The counters on our server are then tied to an ID that no longer exists, and they hold only a date and a number.</li>
+      <li><b>Ask us</b> about your data at the address in <a href="#who">Who we are</a>.</li>
+    </ul>
+
+    <h3>Children</h3>
+    <p>Marquee isn’t meant for children under 13, and we don’t knowingly collect information from them.</p>
+
+    <h2 id="changes">Changes to this policy</h2>
+    <p>If we change what Marquee collects or where it sends it, we’ll update this page and its effective date before the change takes effect.</p>
+  </article>
+</main>
+
+<footer class="foot band">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icon.png" alt="">Marquee</a>
+    <a href="index.html">Home</a>
+    <a href="index.html#faq">Questions</a>
+    <span>Not affiliated with Google. Chrome is a trademark of Google LLC.</span>
+  </div>
+</footer>
+
+<script>
+  { // Label each stacked table cell with its column name, for narrow screens.
+    for (const table of document.querySelectorAll('table.stack')) {
+      const heads = [...table.querySelectorAll('thead th')].map((th) => th.textContent);
+      for (const row of table.querySelectorAll('tbody tr')) {
+        [...row.cells].forEach((cell, i) => { cell.dataset.l = heads[i] ?? ''; });
+      }
+    }
+  }
+</script>
+</body>
+</html>

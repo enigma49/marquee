@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Build failed · CI</title>
+<style>
+body{margin:0;font:16px/1.6 system-ui,sans-serif;color:#1d2230;background:#f6f7fb}
+header{padding:18px 40px;background:#fff;border-bottom:1px solid #e4e7ef;font-weight:700}
+main{padding:24px 40px;max-width:860px}
+h1{font:800 26px system-ui,sans-serif;margin:0 0 6px;color:#c62828}
+pre{background:#0f1117;color:#e6e8ef;border-radius:12px;padding:20px 22px;font:14px/1.55 ui-monospace,Menlo,monospace;white-space:pre-wrap;margin:16px 0}
+.e{color:#ff8a80}
+</style></head><body>
+<header>Pipelines › orders-service › #482</header>
+<main>
+<h1>Job “test” failed</h1>
+<p>tests/test_totals.py failed on step 4 of 6.</p>
+<pre id="target">Traceback (most recent call last):
+  File "app/totals.py", line 18, in order_total
+    subtotal = sum(item["price"] * item["qty"] for item in order["items"])
+  File "app/totals.py", line 18, in &lt;genexpr&gt;
+    subtotal = sum(item["price"] * item["qty"] for item in order["items"])
+<span class="e">TypeError: can't multiply sequence by non-int of type 'float'</span></pre>
+<p>Sample page made for these screenshots.</p>
+</main></body></html>
