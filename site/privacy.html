@@ -24,14 +24,14 @@
 <main class="band">
   <article class="doc">
     <h1>Privacy policy</h1>
-    <p class="muted">Effective 25 December 2026. This covers the Marquee browser extension and the Marquee Free service it uses.</p>
+    <p class="muted">Effective 26 December 2026. This covers the Marquee browser extension and the Marquee Free service it uses.</p>
 
     <section class="summary" aria-label="Summary">
       <h2 style="margin-top:0">In short</h2>
       <ul>
         <li>Marquee looks at a page only when you snip it, highlight text on it, or ask for a summary.</li>
         <li>Your settings, any API keys you add, and your chats stay in your browser. Chats aren’t saved at all.</li>
-        <li>When Marquee Free answers, your question passes through our server to an AI provider. Our server keeps none of your questions, snips or answers: only daily counts of how many answers were given.</li>
+        <li>When Marquee Free answers, your question passes through our server to an AI provider. Our server keeps none of your questions, snips or answers: only daily counts, such as how many answers were given and roughly how many installs used it.</li>
         <li>No accounts, ads, analytics or tracking. We never sell or share your data for anyone’s marketing.</li>
       </ul>
     </section>
@@ -91,7 +91,7 @@
     </ul>
 
     <h3>What our server keeps</h3>
-    <p>Only counters, to enforce the daily free allowance:</p>
+    <p>Only counters: to enforce the daily free allowance, and to know how many people use Marquee Free.</p>
     <div class="scroll">
       <table class="stack">
         <thead><tr><th>Counter</th><th>Identified by</th><th>Holds</th></tr></thead>
@@ -99,10 +99,12 @@
           <tr><td>Your daily answers</td><td>Your random install ID</td><td>Today’s date and a number</td></tr>
           <tr><td>Your network’s daily answers and new sessions</td><td>A keyed, one-way hash of your IP address, never the address itself</td><td>Today’s date and a number</td></tr>
           <tr><td>The whole service’s daily answers</td><td>Nothing about you</td><td>Today’s date and a number</td></tr>
+          <tr><td>Daily usage totals</td><td>Nothing about you (see below)</td><td>For each day: how many answers, new sessions and daily-limit refusals there were, and an estimate of how many different installs used it</td></tr>
         </tbody>
       </table>
     </div>
-    <p>Each counter keeps only its latest day: the next day’s count replaces it.</p>
+    <p>Each allowance counter keeps only its latest day: the next day’s count replaces it. Usage totals are kept for 40 days, then deleted.</p>
+    <p>To estimate how many different installs used Marquee Free without keeping a list of them, our server mixes each install ID through a keyed one-way hash and adds it to a fixed-size statistical summary (a “HyperLogLog” sketch). The summary can say roughly how many different installs it has seen, but no install ID, or anything that identifies one, can be read back out of it.</p>
     <p><b>Our server does not store your questions, snips, text or answers.</b> It passes them to the provider and back, and keeps no copy. Our own error records say only which provider failed and how (for example “provider gemini failed with 404”), never what you asked.</p>
     <p>Our server runs on Cloudflare. Cloudflare keeps basic records of each request, such as the time, the address requested, the result, and the connection’s IP address and country, so we can find faults. These records are deleted after at most 7 days and contain none of your questions or answers.</p>
 
