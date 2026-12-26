@@ -5,3 +5,6 @@ node_modules/
 .DS_Store
 .wrangler/
 .dev.vars
+
+# Rendered demo videos: large binaries, made by store/record-demo.mjs
+store/videos/

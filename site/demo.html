@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marquee demo: snip a scanned worksheet</title>
+<meta name="description" content="A 25-second demo: a student snips a scanned science worksheet and Marquee explains it simply and translates the directions into Spanish, right beside the page.">
+<meta property="og:title" content="Marquee demo: snip a scanned worksheet">
+<meta property="og:description" content="Snip a scanned worksheet: explained simply, directions translated into Spanish, right beside the page.">
+<meta property="og:image" content="media/worksheet-demo-poster.jpg">
+<meta property="og:video" content="media/worksheet-demo.mp4">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<style>
+.demo .wrap { max-width: 1080px; margin: 0 auto; }
+.demo h1 { margin: 0 0 8px; }
+.demo .lede { margin: 0 0 24px; color: var(--muted, #5a6178); max-width: 62ch; }
+.demo video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 14px; background: var(--night); box-shadow: 0 24px 60px rgb(6 10 40 / .25); }
+.demo ol { margin: 28px 0 0; padding-left: 22px; max-width: 70ch; }
+.demo li { margin: 0 0 8px; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="index.html"><img src="icon.png" alt="">Marquee</a>
+  <nav aria-label="Main">
+    <a href="index.html#how">How it works</a>
+    <a href="demo.html" aria-current="page">Demo</a>
+    <a href="index.html#free">Free answers</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="index.html#faq">Questions</a>
+  </nav>
+</header>
+
+<main class="band demo">
+  <div class="wrap">
+    <h1>Snip a scanned worksheet</h1>
+    <p class="lede">A scanned page is just an image: there’s no text to select or copy. With Marquee, a student drags a box around it and asks. The answer appears beside the page.</p>
+    <video controls playsinline preload="metadata" poster="media/worksheet-demo-poster.jpg">
+      <source src="media/worksheet-demo.mp4" type="video/mp4">
+      Your browser can’t play this video. <a href="media/worksheet-demo.mp4">Download it</a> instead.
+    </video>
+    <ol>
+      <li>The student types a question in the side panel: “Explain this simply, then translate the directions into Spanish.”</li>
+      <li>They click Snip and drag a box around the directions and the passage.</li>
+      <li>Marquee reads the image, explains the water cycle in simple words, and translates the directions into Spanish.</li>
+    </ol>
+    <p class="lede" style="margin-top:20px">Recorded with the real extension and a real answer. The worksheet is a sample made for this demo.</p>
+  </div>
+</main>
+
+<footer class="foot band">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icon.png" alt="">Marquee</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="index.html#faq">Questions</a>
+    <span>Not affiliated with Google. Chrome is a trademark of Google LLC.</span>
+  </div>
+</footer>
+
+</body>
+</html>
